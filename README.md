@@ -1,6 +1,7 @@
 # QA Test Cases & Bug Reports – Event Management System
 
 QA portfolio for a SaaS-based event management platform, covering functional testing, API testing, database validation, log analysis, end-to-end testing, UI/UX validation, regression testing and defect management.
+
 ---
 
 ## Scope of Testing
