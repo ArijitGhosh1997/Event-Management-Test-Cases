@@ -1,6 +1,6 @@
 # QA Test Cases & Bug Reports – Event Management System
 
-This repository showcases real-world QA testing scenarios based on SaaS product experience.
+QA portfolio for a SaaS-based event management platform, covering functional testing, end-to-end workflows, UI/UX validation, test case design and defect management.
 
 ---
 
